@@ -1,0 +1,22 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Java / Scala / Spark build output
+target/
+project/target/
+.bsp/
+.metals/
+.scala-build/
+
+# Frontend dependencies and output
+frontend/node_modules/
+frontend/dist/
+
+# Local editor and operating-system files
+.vscode/
+.DS_Store
+
+# Generated machine-learning model files
+models/
